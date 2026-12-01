@@ -15,7 +15,7 @@ They never connect, with one exception: the headquarters dashboard reads this va
 - `architecture/`: how this vault is built: the three kinds of page, the log test, which page owns a rule, how a section is shaped. Read it before adding a folder.
 - `business.md`, `brand/`, `knowledge/`: what the business is, how it looks and sounds, what's been learned.
 - `company/`, `operations/`, `sales/`, `marketing/`: strategy, team, finances, onboarding, policies, playbook, compliance, sales process, offers, scripts, sales psychology, social media (every platform: page, frameworks, hooks), websites.
-- `departments/`: departments → agent teams → team members → skills. Ships with the Dev Team; lessons and skill docs add the rest.
+- `departments/`: departments → agent teams → team members → skills. Ships with two teams, the Dev Team (IT / Systems) and the Website Team (Marketing); lessons and skill docs add the rest.
 - `routines/`: one description page for each job that runs on its own (what it does, where it runs, when, what it needs). The code lives in your headquarters repo.
 - `clients/`: for members who do client work: one folder per client, with its setup facts and the one allowed log.
 - `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`: the rules every AI follows.

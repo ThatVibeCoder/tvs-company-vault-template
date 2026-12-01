@@ -1,6 +1,6 @@
 # Typography
 
-**Filled by:** the colors and fonts step in the Build Your Landing Page lesson (your AI reads the fonts from your site or logo, or picks them with you), before the page gets built. Kept by the Designer on the Content Team, once the Content Team lesson builds it.
+**Filled by:** the Make It Look Like You lesson (say "fill in my brand colors and fonts": the Website Team's Page Builder runs style-the-page, which reads the fonts from your site or logo, or picks them with you), before the first page gets built. Kept by the Designer on the Content Team, once the Content Team lesson builds it.
 
 This gets filled before your first page gets built, worked out with your AI when you get there. Your fonts, so pages and graphics stop guessing.
 

@@ -17,7 +17,7 @@ It runs on free tools. A form needs a free form service (Formspree's free plan, 
 
 **If the site isn't in a website repo** (business.md names Wix, Squarespace, Webflow, Shopify or another builder): the form lives in that builder, not in this repo. Run the same steps there, giving the owner plain clicks for that builder's form settings. Never rebuild their page in a repo to fix a form.
 
-**If no page has a form yet:** say so in one line. That's not a broken form, it's one that was never built: the Page Builder's build-a-page adds it (it arrives with the Website Team, which its lesson builds). Stop there.
+**If no page has a form yet:** say so in one line. That's not a broken form, it's one that was never built: the Page Builder's build-a-page adds it (Website Team). Stop there.
 
 ## Say this first
 "I'll find where your form sends its answers, send one test answer like a stranger would, fix the one thing that's stopping it, then send another to prove it lands in your inbox. Nothing on the page changes except what's broken. Which page is the form on, and which email should the answers go to?"
