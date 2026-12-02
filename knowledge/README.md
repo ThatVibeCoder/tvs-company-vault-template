@@ -16,7 +16,7 @@ What your business has learned, filed so any team member can find it. `business.
 | The post shapes beating their channel's size in your space | `outliers.md` (only the latest top three) | knowledge | the Research Team lesson |
 | What gets built when someone buys each offer | `offers/` | knowledge | the Build Your Offer lesson |
 | Where your work lives in Notion or your CRM: every database and its id | `notion-map.md` | pointer | you, the day you connect it |
-| Every landing page you have, which offer it sells, and where it lives | `landing-pages.json` (shape below) | pointer | the Website Team lesson's Page Builder adds each page; the Dev Team's ship-a-page marks it live |
+| Every landing page you have, which offer it sells, and where it lives | `landing-pages.json` (shape below) | pointer | the Website Team's Page Builder (build-a-page) adds each page; the Dev Team's ship-a-page marks it live |
 | Packs from the community, one folder per team they feed | `packs/` | knowledge | you, when a pack arrives |
 | Reports a team workflow makes: a few of each kind, not a running record | `reports/` | the one folder of dated files | the team workflows that make them |
 

@@ -1,5 +1,17 @@
 # Changelog
 
+## v6 · 2026-12-01
+- The Website Team now ships in the template, next to the Dev Team: `departments/marketing/website-team/`. Page Builder (write-headlines, page-copy, style-the-page, build-a-page, review-a-page) and Traffic Agent (seo-foundations, ai-visibility, speed-check, weekly-traffic-read), with two workflows, "build my landing page" and "audit my site".
+- The Page Builder uses whatever design skills or design repos are on the owner's computer (a DESIGN.md, a builder, a polish or critique skill), suggests updating them, and works fine with none. Brand colors and fonts always come from `brand/`.
+- `routines/traffic-report/README.md` now belongs to the Website Team (its Traffic Agent reads the report). The `brand/colors.md` and `brand/typography.md` headers name the Make It Look Like You lesson.
+
+### How to update
+1. Add the Website Team from the template as one folder: `departments/marketing/website-team/` (add-from-template). If you already built a Website Team from its lesson, keep yours: add-from-template shows the differences first.
+2. Take the new `routines/traffic-report/README.md` header line (`team: Website Team`), and the new `AGENTS.md`, `README.md`, `departments/README.md`, `departments/marketing/README.md` lines that list the teams.
+3. Take the new Dev Team `team.md`, `fix-my-form` and `add-from-template`.
+4. In `brand/colors.md` and `brand/typography.md`, only the `**Filled by:**` line changed. Keep every line the owner filled in.
+5. Run the sync command, then save-work.
+
 ## v5 · 2026-11-25
 - Two repos: this vault (knowledge, teams, skills, descriptions of what runs) and your marketing headquarters (the things that run; template github.com/ThatVibeCoder/tvs-marketing-headquarters). README, START-HERE and AGENTS say which is which. The old engine repo is no longer used.
 - New `architecture/Vault Architecture.md`: the two jobs of the vault, the three kinds of page, the log test, which page owns a rule, how a section is shaped, how settled each rule is, the map of top folders, and what never goes here.

@@ -9,7 +9,7 @@ purpose: "Keeps the machine under everything running: your repo, your live site,
 
 What this team owns: the machine under everything else. The repo, the live site, the database, the keys, and the checks that keep them honest. The other teams do the marketing and the selling once their lessons build them; this team keeps the lights on.
 
-This team comes pre-built: it's the one team in your folder from Day 1, because every other team needs it (saving your work to GitHub, your keys, connecting your tools, shipping your pages). You don't design it, you summon it. Each team member already knows its job. The only thing they need from you is a connection to your own accounts, once.
+This team comes pre-built: it's in your folder from Day 1, because every other team needs it (saving your work to GitHub, your keys, connecting your tools, shipping your pages). You don't design it, you summon it. Each team member already knows its job. The only thing they need from you is a connection to your own accounts, once.
 
 ## Members
 - **Planner** (`planner/`): writes a one-page plan before anything gets built.
@@ -41,7 +41,7 @@ When: The one-time setup that connects your repo, hosting, database and tools. E
 ## Workflow: ship my landing page
 Say: "ship my landing page"
 Also say: deploy my site, put my page live, push this to production
-When: A page in your website repo is ready to go live (the test page, or one the Website Team built once its lesson adds it). If "set up my code base" never ran, run that first.
+When: A page in your website repo is ready to go live (the test page, or one the Website Team built). If "set up my code base" never ran, run that first.
 ### Plan
 1. **Planner** · one-plan · turns the page that's ready into a one-page ship plan. You say go. [you approve]
 ### Save
