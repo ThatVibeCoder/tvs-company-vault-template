@@ -11,10 +11,10 @@ What your business has learned, filed so any team member can find it. `business.
 | Your business audit: tools, hours, what to cut, what to hand off first | `business-audit.md` | knowledge | the Cut What You Don't Need lesson |
 | Your goals: what you're going after next, crossed off as they land | `goals.md` | knowledge | the Future Achievements lesson |
 | Your content topics and the 4 questions every post answers | `topics.md` | knowledge | the Pick Your Platforms lesson |
-| One file per competitor, plus the summary | `competitors/` | knowledge | the Research Team lesson |
-| Marketing that works, one file per shape worth stealing | `swipes/` | knowledge | the Research Team lesson |
-| The post shapes beating their channel's size in your space | `outliers.md` (only the latest top three) | knowledge | the Research Team lesson |
-| What gets built when someone buys each offer | `offers/` | knowledge | the Build Your Offer lesson |
+| One file per competitor, plus the summary | `competitors/` | knowledge | the Scan Your Competitors lesson |
+| Marketing that works, one file per shape worth stealing | `swipes/` | knowledge | you, any time something catches your eye |
+| The post shapes beating their channel's size in your space | `outliers.md` (only the latest top three) | knowledge | your AI, when you ask what's working in your space |
+| What gets built when someone buys each offer | `offers/` | knowledge | you, when you write down how an offer gets delivered |
 | Where your work lives in Notion or your CRM: every database and its id | `notion-map.md` | pointer | you, the day you connect it |
 | Every landing page you have, which offer it sells, and where it lives | `landing-pages.json` (shape below) | pointer | the Website Team's Page Builder (build-a-page) adds each page; the Dev Team's ship-a-page marks it live |
 | Packs from the community, one folder per team they feed | `packs/` | knowledge | you, when a pack arrives |

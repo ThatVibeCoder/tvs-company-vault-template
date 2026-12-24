@@ -1,6 +1,6 @@
 # Outliers
 
-**Filled by:** the Research Team lesson: its Researcher looks for outliers monthly.
+**Filled by:** your AI, when you ask it what's doing unusually well in your space.
 
 The post shapes doing far better than their channel's size in your space, right now. This page holds **only the latest top three**: the link, the shape that made it work (not the topic), and one line on what your content team could do with that shape.
 

@@ -32,4 +32,4 @@ Never write a key on this page. Only the name, and where it's kept.
 On the run's page on GitHub (the Actions tab), plus a download of the same report that GitHub keeps for 30 days. It is never saved into this vault: a pile of weekly reports would be a log. When you want last week's numbers, say "read my traffic": the Website Team's Traffic Agent (weekly-traffic-read) reads the latest run for you.
 
 ## The how-to
-Setting it up, running it, and what to do when it fails: `automations/traffic-report/README.md` in your headquarters repo (template: github.com/ThatVibeCoder/tvs-marketing-headquarters). Your course lesson walks you through it.
+Setting it up, running it, and what to do when it fails: `automations/traffic-report/README.md` in your headquarters repo (template: github.com/ThatVibeCoder/tvs-marketing-headquarters). Your AI walks you through it.

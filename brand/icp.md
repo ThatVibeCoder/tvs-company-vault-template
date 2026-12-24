@@ -1,6 +1,6 @@
 # ICP: Who You Serve
 
-**Filled by:** the Lock In Your ICP lesson. Kept by the Company Strategist on the Strategy Team.
+**Filled by:** the Lock In Your ICP lesson. Kept by the Business Keeper on the Strategy Team.
 
 The one person you sell to, in their own words. Every writer, page and offer reads this file first.
 

@@ -1,6 +1,6 @@
 # Offer
 
-**Filled by:** the Build Your Offer lesson; the headline in Chapter 3's Write the Top of Your Page lesson. Kept by the Company Strategist on the Strategy Team.
+**Filled by:** the Build Your Offer lesson; the headline in Chapter 3's Write the Top of Your Page lesson. Kept by the Business Keeper on the Strategy Team.
 
 What you actually sell, in one sentence, and the headline that leads with it. The website team reads this before building any page.
 

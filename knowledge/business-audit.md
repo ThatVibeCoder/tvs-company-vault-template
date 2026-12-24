@@ -1,6 +1,6 @@
 # Business Audit
 
-**Filled by:** the Cut What You Don't Need lesson, using what the Walk Your Whole Business lesson wrote into `business.md`. Kept by the Company Strategist on the Strategy Team. Read by every team member that picks what comes next.
+**Filled by:** the Cut What You Don't Need lesson, using what the Walk Your Whole Business lesson wrote into `business.md`. Kept by the Business Keeper on the Strategy Team. Read it when you're deciding what to hand off next.
 
 Where your money and your hours really go, what to cut, and what to hand off first. A section that still says _Not filled in yet._ counts as missing.
 
