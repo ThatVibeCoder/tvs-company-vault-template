@@ -1,6 +1,6 @@
 # Friction Points
 
-**Filled by:** the Solve 5 Friction Points lesson. Kept by the Company Strategist on the Strategy Team.
+**Filled by:** the Solve 5 Friction Points lesson. Kept by the Business Keeper on the Strategy Team.
 
 The five things that stop your buyer from saying yes, in their words, and your honest answer to each. Your offer gets checked against these, and your writers use them as ammunition.
 

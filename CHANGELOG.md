@@ -1,5 +1,14 @@
 # Changelog
 
+## v8 · 2026-12-24
+- The Company Strategist is now the Business Keeper: the team member that holds your business, buyer, offer and voice interviews. Already have a `company-strategist/` folder? Keep it, with everything in it. It's the same team member, your skills still work, and your lessons know to use it. Don't make a second one.
+- Page headers and folder READMEs name the lessons as they are now.
+
+### How to update
+1. Take the new `AGENTS.md`. If you added anything to yours, move it into "Your own rules" at the bottom.
+2. The other changes are one-line headers. They're optional, so never replace a page you've filled in.
+3. Change `VERSION` to 8, run the sync command, then save-work.
+
 ## v7 · 2026-12-24
 - `AGENTS.md` is about a third of its old length. The details moved: where each file goes, sync errors, adding a team and where corrections go are in `docs/REFERENCE.md`. It has a new part on building for the future, and a spot at the bottom for your own rules.
 - New `MEMORY.md`: what your AI has learned, read at the start of every chat. `CLAUDE.md` and `GEMINI.md` now load it with `AGENTS.md`.

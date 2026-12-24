@@ -6,7 +6,7 @@ This is the owner's company, built as files: what the business is, how it sounds
 | The owner wants | Start at |
 |---|---|
 | A team, workflow or skill they named | Its `team.md` or skill in `departments/` |
-| Anything else done | `departments/operations/strategy-team/company-strategist/skills/company-strategist/SKILL.md` if it exists. If not, find the team in `departments/` that owns the job |
+| Anything else done | The team in `departments/` that owns the job |
 | To find something, or know where it's saved | The table in `START-HERE.md` |
 | To build from a lesson, or add a team or skill | The lesson's doc, then `docs/REFERENCE.md` |
 | To add or move a page or folder | `architecture/Vault Architecture.md` |

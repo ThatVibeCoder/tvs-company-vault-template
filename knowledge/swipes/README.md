@@ -1,6 +1,6 @@
 # Swipes
 
-**Filled by:** the Research Team lesson: its Researcher files a swipe whenever you send something that caught your eye.
+**Filled by:** you. Send your AI something that caught your eye and ask it to file a swipe.
 
 A swipe is someone else's marketing that teaches a shape worth stealing: what it is, where it came from, why it works, the shape, and its job (hook, offer, proof or structure). The job tag is how a writer finds "I need a proof section" later.
 
