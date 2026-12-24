@@ -1,6 +1,6 @@
 # Channels
 
-**Filled by:** The Everyone Trap lesson (both sections). Kept by the Company Strategist on the Strategy Team (set up in the Set Up Your Company Strategist lesson).
+**Filled by:** The Everyone Trap lesson (both sections). Kept by the Company Strategist on the Strategy Team.
 
 The set-your-content-mix skill sets your funnel split and where you actually show up. Not every platform, your platforms, with an honest split that matches the hours you really have.
 

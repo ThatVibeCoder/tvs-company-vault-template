@@ -1,6 +1,6 @@
 # Voice
 
-**Filled by:** the Round Up Your Own Words lesson (the first pass: the map and your best short pieces), then the Build Your Voice Profile lesson (the deeper pass, from your long material). Kept by the Company Strategist on the Strategy Team (set up in the Set Up Your Company Strategist lesson).
+**Filled by:** the Round Up Your Own Words lesson (the first pass: the map and your best short pieces), then the Build Your Voice Profile lesson (the deeper pass, from your long material). Kept by the Company Strategist on the Strategy Team.
 
 A map of where your real voice lives (your messages to clients, posts, newsletters, videos and recordings, and where to find each one), plus your best short pieces word for word, so any AI goes and reads the real thing before it writes anything for you. It's not a rulebook: the notes under the headings say what to look for in your real words. Every writer reads this before writing anything. It's the single source of truth: other files point here, never copy it.
 
