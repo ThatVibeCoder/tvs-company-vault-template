@@ -1,87 +1,44 @@
-# How to work in this repo
+# How to work in this vault
 
-The rules for every AI in this repo. Codex, Cursor and Grok Build load this file on their own; Claude Code loads it through `CLAUDE.md` and Gemini CLI through `GEMINI.md`, two pointers `tools/sync.py` writes. The rules are written only here.
+This is the owner's company, built as files: what the business is, how it sounds, and the agent teams that do its work. Course lessons fill it in from the owner's answers. Read `MEMORY.md` next, unless your app already loaded it (Claude Code and Gemini CLI do).
 
-**This repo is the company vault** (knowledge, brand, departments, agent teams, skills, and descriptions of what runs on its own), opened in Obsidian and read by every AI. The things that run (automations, GitHub Actions, the posting queue, the dashboard picture) live in the owner's second repo, the marketing headquarters (template: github.com/ThatVibeCoder/tvs-marketing-headquarters). The website has its own repo. The vault and the headquarters never connect, with one exception: the headquarters dashboard reads this vault's team folders to draw its picture. Nothing in this vault reads, writes or runs the headquarters. Where a fact lives somewhere else on purpose (Notion, a CRM), the section here points to the exact page instead of copying it. Front door for people: `START-HERE.md`. How the vault is built (the three kinds of page, the log test, which page owns a rule): `architecture/Vault Architecture.md`; read it before adding a page, a folder or a new kind of file.
+## Where to start
+| The owner wants | Start at |
+|---|---|
+| A team, workflow or skill they named | Its `team.md` or skill in `departments/` |
+| Anything else done | `departments/operations/strategy-team/company-strategist/skills/company-strategist/SKILL.md` if it exists. If not, find the team in `departments/` that owns the job |
+| To find something, or know where it's saved | The table in `START-HERE.md` |
+| To build from a lesson, or add a team or skill | The lesson's doc, then `docs/REFERENCE.md` |
+| To add or move a page or folder | `architecture/Vault Architecture.md` |
+| "Save my work" | The save-work skill |
 
-This is the owner's company, built as files. It starts as a skeleton: `departments/` holds two teams, the Dev Team (`departments/it-systems/dev-team/`), the plumbing every other team needs (saving to GitHub, keys, connecting tools, shipping pages), and the Website Team (`departments/marketing/website-team/`), which writes, builds and gets your pages found. Every other team comes from a classroom lesson, whose skill doc builds it in `departments/` from the owner's own answers.
-
-## Read only what the job needs
-
-Read the files the skill you're running names, and nothing else up front. A skill names the `brand/` files and the parts of `business.md` it needs; a skill that names none needs none. Installing a skill (saving its `SKILL.md` and running sync) reads nothing from `business.md` or `brand/`. If a skill writes words, plans or pages for the business and names no files, read `business.md` and the one `brand/` file the job is about (`voice.md` for words, `offer.md` for what you sell, `icp.md` for who it's for), never the whole folder.
-
-**A file or section that still says `_Not filled in yet._` counts as missing**, when the job reads it. So does a file that's only the template's own explanation with nothing filled in. Stop, name what's missing and the lesson that fills it (by the lesson's title, never a day number), and ask. Generic work written around a missing file is worse than a question. **The one exception:** when the skill you're running says what to do with a missing or empty file (set-up-your-company-strategist and the brain-dump skills do, and so does any skill with its own "If ... still says `_Not filled in yet._`" line), follow the skill for that file instead of stopping. It was written knowing the file might be empty.
-
-## The front door: your Company Strategist
-
-The Company Strategist is on the Strategy Team (`departments/operations/strategy-team/company-strategist/`), set up in the Set Up Your Company Strategist lesson. Its two skills: set-up-your-company-strategist (that lesson's) and company-strategist (the front door). It keeps the facts the Chapter 2 lessons gather (`business.md`, `knowledge/business-audit.md` and the files in `brand/`), and every Chapter 2 interview skill is saved under it, in `company-strategist/skills/<skill>/SKILL.md`, so the owner can rerun it ("update my ICP"). Never save one under another team or a new team member.
-
-- **Once `departments/operations/strategy-team/company-strategist/skills/company-strategist/SKILL.md` is there,** start there for any ask that names no team, workflow or skill (and whenever the owner says "talk to my company strategist"): read the strategist's file (`company-strategist.md`), then that skill, and follow it. It routes every ask to the team that owns it. It reads which teams are in `departments/` fresh every time, so it finds a team a lesson added yesterday on its own, with nothing to register. When none fits, it says which lesson builds that team. It never does a team's job itself.
-- **Until then there's no front door:** check which teams are in `departments/` right now. If one owns the ask, run it by that team's own front door (its `team.md`). If none does, say in one line which lesson builds the team that would (by the lesson's title, never a day number; if you don't know the title, say "the <Team Name> lesson"), and help with what's here.
-- **If the owner says "set up my company strategist"** (or names that lesson), run set-up-your-company-strategist if it's there. If it isn't, say in one line that the Set Up Your Company Strategist lesson's skill doc installs it, and point them at that doc.
-
-When the owner names a team, a workflow or a skill, skip the front door and run what they named.
+No team for it yet? Say so, name the lesson that builds it if you know, and help with what's here. Read only what the job needs, never all of `brand/`.
 
 ## Where things go
-
-Every piece of information has exactly one home; add to it, never copy it somewhere else.
-- `business.md`: what the business is, the money, the week, the tools. `brand/`: who you serve (`icp.md`), what you believe (`contrarian-take.md`), where you show up (`channels.md`), what stops the buyer (`friction-points.md`), what you sell and its price (`offer.md`), how you sound (`voice.md`: a map of where the owner's real voice lives; read what it points at), banned words (`guidelines.md`), colors and fonts.
-- `knowledge/`: what's been learned (topics, goals, competitors, swipes, outliers, `reports/`, `landing-pages.json`). Hooks live in `marketing/social/hooks/<platform>.md` (a skill that still says `knowledge/hooks.md` means these files).
-- `routines/<name>/README.md`: one description page per job that runs on its own (what, where, when, what it needs). The code lives in the headquarters repo or as a scheduled task on the owner's computer, never here.
-- `clients/<client>/`: for owners who do client work. `setup.md` (the facts), `log.md` (the one allowed log in the vault), and anything made for that client.
-- **Never in this vault:** logs (anything that gets a new row or file every time something happens: point at where it lives instead), code that runs (headquarters repo), the website's files (website repo), keys.
-- `departments/<department>/<team>/`: a team (`team.md`), its members (`<member>/<member>.md`) and their skills (`<member>/skills/<skill>/SKILL.md`). Finished work goes in `output/` next to the member that made it.
-- A home inside a team's folder only exists once that team's lesson builds it; never make a team folder by hand.
-
-Read `docs/REFERENCE.md` only when you need more: "Where everything goes" for the full table of homes (or a home that isn't listed above), "The shape" for the `team.md`, member and skill formats, "Commands" for how shortcuts are built, "Adding something new" when a lesson builds a team, "Memory" for where a correction goes. If something truly has no home, ask the owner before making one and add it to that table in the same change.
-
-## Running skills, teams and workflows, on each AI
-
-Every team, workflow and skill gets a shortcut that sync writes (`.claude/skills/`, `.agents/skills/`, `.gemini/commands/`, `.cursor/commands/`). Never write a skill into those folders or edit a shortcut: save the real skill inside its team member, then run sync.
-- **Codex:** `$dev-team`, `$save-work`, or pick it from the `/skills` menu.
-- **Claude Code, Gemini CLI, Cursor, Grok Build:** `/dev-team`, `/save-work` (Grok Build once you've trusted this folder).
-- **Any other agent:** say it ("run my dev team"). Plain words work everywhere.
+Each fact has one home. Link to it, don't copy it.
+- **The business:** `business.md`. **Buyer, offer, voice, look:** `brand/`. The price lives only in `brand/offer.md`, under What It Costs.
+- **What's been learned:** `knowledge/`. Goals go in `knowledge/goals.md`.
+- **Finished work:** `output/`, next to the team member that made it.
+- **How the owner likes to work:** `MEMORY.md`.
+- **Unfinished work for the next chat:** `handoffs/`.
+- **Not here:** code that runs (the headquarters repo), website files (the website repo), and records that grow every day (point to the tool that keeps them).
 
 ## Running a workflow
+Read the team's `team.md` and do the steps in order. Each step belongs to the team member it names: read their file, then run the skill if the step names one. Stop at every `[you approve]` until the owner says yes. If a step needs something that isn't set up, say so, name its lesson, and skip it. Never fake it. End with what got made and where it's saved.
 
-1. Read the team's `team.md` and find the workflow.
-2. Run the steps in order. For each step, read that team member's file. If the step names a skill, run that skill once. If it doesn't, the team member does what the step says.
-3. At every `[you approve]` step, stop, show the owner the work, and wait for a yes.
-4. `seeded` means a team member hasn't been set up by its lesson yet. Its skills still run. If a step needs something that isn't there yet (a connection, a filled brand file, a skill a lesson installs), say so in one plain line, name the lesson that sets it up, and skip that step. Don't fake it.
-5. At the end, say what got made and where it was saved.
+## What has to go right
+- **Ask first.** Never publish, send, post, spend or delete without the owner's yes for that exact thing. Offer to save when files changed.
+- **Don't invent.** `_Not filled in yet._` means missing: ask, and name the lesson that fills it. Only a skill that says what to do with an empty file can go on without it.
+- **Show before you replace** anything the owner wrote.
+- **Keys live only in `.env`,** never in a page or in code a browser loads. The add-a-key skill puts one there. If a key leaks, get a new one and turn the old one off.
+- **Check before it's public.** Run security-sweep before a page goes live.
+- **Shortcuts are built, not written.** After changing a team, skill or routine, run `python3 tools/sync.py` once (Windows: `py tools/sync.py`). On an error, stop and show the owner: "Keep it in sync" in `docs/REFERENCE.md`.
 
-## Keep it in sync: run the sync command
+## Building for the future
+AI gets better every month, so keep this vault light.
+- Write down what only this business knows: what's true, where it lives, what the owner decided and why. Let the agent work out how.
+- Give the goal and the reason before a list of steps. Keep firm rules for real harm.
+- Fix or remove what's stale. If today's AI no longer needs a step, tell the owner, and test the work without it before cutting it.
 
-Run it when a team, team member, skill, workflow or routine is added, renamed or removed, and before every save. It checks the structure (including each routine page's header) and rebuilds every shortcut and pointer. **Run it once.** If it prints a line starting with FIX, show the owner that exact line and stop. If it prints BLOCKED, your AI's safety settings stopped the write (Codex keeps `.agents/` read-only): ask the owner to approve the command once, or to run it in their own terminal, then run it once more. Never fix-and-rerun on your own, and never run it again on an error nothing has changed. `--check` changes nothing and fails if anything is out of date; save-work runs it.
-
-**Which command, by computer** (check which one the owner is on first):
-- **Mac or Linux:** `python3 tools/sync.py`
-- **Windows:** `py tools/sync.py` (if that isn't found, try `python tools/sync.py`)
-
-**If none of those work, Python isn't installed.** Stop, give the owner the one install command for their computer, and wait for them to say it's done:
-- **Windows:** `winget install Python.Python.3.12`, then close and reopen the terminal.
-- **Mac:** `xcode-select --install`, then accept.
-- **Linux:** `sudo apt install python3` (or their system's package manager).
-
-Never run a system install yourself, and never hand-build the shortcuts, commands or pointer files: only sync writes those.
-
-## Building from a lesson
-
-A lesson's skill doc says which team, team member or skill it builds. Follow it exactly, write what it gathers into its one home, then run sync once. If the folder is already there, build onto it: never replace a team member file or skill without showing the owner what would change and getting a yes. Never touch `business.md` or `brand/` except where the doc says to fill them. Two skills doing one job is a bug: check for one under another name first.
-
-## Memory
-
-When the owner says "always" or "remember", or makes the same correction twice, write it down right then: business-wide facts in their file from the table (with a dated `## Updates` line), one member's habits in its `## Memory`, a whole team's in `team.md`. A correction to how the owner sounds goes into `brand/voice.md` only after they confirm. Skills don't hold memory.
-
-## Standing security rules (every session, every build)
-
-- Keys live in the `.env` file only (that exact name), and any call that uses a key happens server-side, never in code a browser downloads.
-- Nothing secret ever goes in a page, a skill file, a brand file or a chat message. The owner pastes a key once, into add-a-key, and never again.
-- Before any save that changed pages or wiring, run the code reviewer's review-changes. Before anything public ships, run the security checker.
-- A leaked key means a NEW key from the tool's own site and the old one turned off. Deleting the file is not the fix.
-
-## Saving
-
-The owner can save from Day 1 with the GitHub Agent's save-work. When the owner says "save my work" (or types `/save-work`, `$save-work` in Codex), run the save-work shortcut (in an agent without shortcuts, `departments/it-systems/dev-team/github-agent/skills/save-work/SKILL.md`): it runs `python3 tools/sync.py --check`, then saves one checkpoint and sends it to GitHub. If the folder isn't connected to GitHub yet, run the GitHub Agent's set-up-repo first (part of "set up my code base"). When a session changed files, offer once, in one short line, to save them. Never save on your own.
-
-Notion is optional: if the owner tracks their team there, mirror new team members; if not, say nothing. When the owner names a lesson or a goal, match it to the right skill or workflow by what it means, not by a number.
+## Your own rules
+_None yet. One line each, with the date and the reason. Only what the owner calls a rule for every job; everything else they mention goes in `MEMORY.md`._

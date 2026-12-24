@@ -10,7 +10,7 @@ One folder per client: `clients/<client-name>/` (short, lowercase, dashes, like 
 - **Anything made for this one client** (a plan, a keyword list, a report you hand them): it lives in this client's folder, never in `knowledge/` or a team's `output/`.
 
 ## The one allowed log: `log.md`
-Everywhere else in this vault, a page that grows a new line every time something happens is a log, and logs don't belong here (see `architecture/Vault Architecture.md`). A client's `log.md` is the one exception, so nothing about a client gets missed when you come back to them weeks later.
+Logs don't belong anywhere else in this vault (see `architecture/Vault Architecture.md`). This one is here so nothing about a client gets missed when you come back to them weeks later.
 
 **What goes in it:**
 - what you and the client said (texts, calls, emails), in a line or two;

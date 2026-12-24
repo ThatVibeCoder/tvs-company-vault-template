@@ -10,9 +10,9 @@ departments/<department>/<team>/<member>/skills/<skill>/SKILL.md   one skill
 departments/<department>/<team>/<member>/output/        that member's finished work
 ```
 
-**What goes here:** teams, team members, skills, and each member's finished work in its `output/`. It ships with two teams, the Dev Team (`it-systems/dev-team/`) and the Website Team (`marketing/website-team/`). Every other team comes from its course lesson, whose skill doc builds it here.
+**What goes here:** teams, team members, skills, and each member's finished work in its `output/`. The Dev Team and the Website Team come with the vault. Every other team is built by its course lesson.
 
-**What never goes here:** client information (`clients/`), logs or run records, the code for jobs that run on their own (your headquarters repo), loose notes. Never make a team folder by hand to hold a file.
+**What never goes here:** client information (`clients/`), code that runs on its own (your headquarters repo), loose notes. Never make a team folder by hand to hold a file.
 
 **After any change here,** run the sync command (`python3 tools/sync.py`, or `py tools/sync.py` on Windows). It checks the shape and rebuilds the shortcuts (`/dev-team`, `/save-work`) for every AI.
 
