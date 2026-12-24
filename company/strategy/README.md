@@ -1,7 +1,7 @@
 # Strategy
 
-Direction, decision history, goals, KPIs, competitors.
+Direction, decisions (with the date and why) and KPIs. Goals are in `knowledge/goals.md`, competitors in `knowledge/competitors/`.
 
-> **Router rule:** if this company keeps this information somewhere else (Notion, a CRM, a Google Doc), write a pointer to the exact page here instead of copying it, so nothing exists twice. If it lives here, write it here.
+> **Router rule:** if you keep this somewhere else (Notion, a CRM, a Google Doc), put a link to the exact page here instead of a copy.
 
 _Not filled in yet._

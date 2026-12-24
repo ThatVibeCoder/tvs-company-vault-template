@@ -1,55 +1,42 @@
-# TVS Company Vault Template
+# Your Company Vault
 
-The company, as files: who the company is, how it works, and every department, agent team and skill. One copy per company, opened in Obsidian and read by every AI (Claude Code, Codex, Cursor, Gemini).
+Your company, written down as files: who you are, who you serve, how you sound, and the agent teams that do the work. Your AI reads it, so you don't have to explain your business in every new chat. You look through it in Obsidian.
 
-## You need two repos
-| Repo | What it's for | Template |
+It starts nearly empty on purpose. Your course lessons fill it in from your own answers.
+
+## Your two repos
+| Repo | What it's for | Made from |
 |---|---|---|
-| **Your company vault** (this template) | Knowledge, brand, agent teams, skills, and one description page for each job that runs on its own. It's what your AI reads. | github.com/ThatVibeCoder/tvs-company-vault-template |
-| **Your marketing headquarters** (your second repo) | The things that run: automations, GitHub Actions, the posting queue, the dashboard picture. | github.com/ThatVibeCoder/tvs-marketing-headquarters |
+| **Company vault** (this one), `<company>-company-vault` | What your business knows, and your agent teams | [tvs-company-vault-template](https://github.com/ThatVibeCoder/tvs-company-vault-template) |
+| **Marketing headquarters**, `<company>-marketing-headquarters` | What runs without you: scheduled jobs, posts waiting to go out | [tvs-marketing-headquarters](https://github.com/ThatVibeCoder/tvs-marketing-headquarters) |
 
-They never connect, with one exception: the headquarters dashboard reads this vault's team folders to draw its picture. Nothing in this vault reads or runs the headquarters. Later in the course your website gets a third repo of its own.
+They stay separate. The one link is the headquarters dashboard, which reads your team files to draw its picture. Your website gets its own repo later in the course.
 
-## What's in this repo
-- `START-HERE.md`: the front door. Where everything is, here or somewhere else.
-- `architecture/`: how this vault is built: the three kinds of page, the log test, which page owns a rule, how a section is shaped. Read it before adding a folder.
-- `business.md`, `brand/`, `knowledge/`: what the business is, how it looks and sounds, what's been learned.
-- `company/`, `operations/`, `sales/`, `marketing/`: strategy, team, finances, onboarding, policies, playbook, compliance, sales process, offers, scripts, sales psychology, social media (every platform: page, frameworks, hooks), websites.
-- `departments/`: departments → agent teams → team members → skills. Ships with two teams, the Dev Team (IT / Systems) and the Website Team (Marketing); lessons and skill docs add the rest.
-- `routines/`: one description page for each job that runs on its own (what it does, where it runs, when, what it needs). The code lives in your headquarters repo.
-- `clients/`: for members who do client work: one folder per client, with its setup facts and the one allowed log.
-- `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`: the rules every AI follows.
-- `docs/REFERENCE.md`: the long reference (every home, every format).
-- `.claude/`, `.agents/`, `.cursor/`, `.gemini/`: the shortcuts that make every skill work in each AI. Built by sync; never edited by hand.
-- `tools/sync.py`, `tools/install-skills.sh`: build the shortcuts; make the skills work from any folder.
+## Set it up
+1. On GitHub, press **Use this template** and name your copy `<company>-company-vault`. Keep it **private**.
+2. Give your AI the link to your copy and ask it to clone it onto your computer.
+3. Ask your AI to finish the setup below.
+4. In Obsidian, click **Open folder as vault** and pick this folder.
 
-Every top folder has a `README.md` that says what belongs there and what never does.
+**For the AI finishing the setup:**
+1. Check that this is the owner's own private copy, not the public template. If it isn't, stop and tell them.
+2. Run `python3 tools/sync.py` once (Windows: `py tools/sync.py`). If it fails, follow "Keep it in sync" in `docs/REFERENCE.md`.
+3. Tell the owner it's ready, and remind them of step 4 above. Leave `business.md` and `brand/` empty: the lessons fill them.
 
-## The vault is a knowledge base, never a log
-This vault holds what the company knows and how it does things. When something lives somewhere else on purpose (Notion, a CRM, Google Analytics, the platform you post on), the page here **points to the exact place instead of copying it**, so information never doubles up and your AI reads the real thing in the moment. Anything that would get a new row every time something happens is a log, and logs don't go here (the one exception is a client's `log.md`).
+## Use it
+- **Talk to it.** Open your AI in this folder and say what you want.
+- **Call a team.** Type `/dev-team` or `/website-team` (in Codex, `$dev-team`). Those two come with the vault. Lessons build the rest.
+- **Save.** Say "save my work" and it goes to GitHub.
+- **Stop halfway.** Say "write a handoff" and the next chat picks up from there.
+- **Update.** Say "update my vault to the newest version". What's new is in `CHANGELOG.md`.
 
-## How the owner uses it
-1. **Use this template** on GitHub (the green "Use this template" button) → your own copy, named `<company>-company-vault`. Keep it private.
-2. Download it (`git clone <your copy's address>`) and open the folder in Obsidian (Manage vaults → Open folder as vault).
-3. Do the same for your second repo: **use the headquarters template** (github.com/ThatVibeCoder/tvs-marketing-headquarters) → `<company>-marketing-headquarters`, private, and clone it next to this one. Don't open it in Obsidian.
-4. Fill `business.md`, `brand/` and the sections by talking to your AI. Every empty page says `_Not filled in yet._` and what belongs there.
-5. Open your AI in this folder and run your teams (`/dev-team`, and the skills your lessons install).
-6. Add a new skill → run `python3 tools/sync.py` (Windows: `py tools/sync.py`) → it works in every AI.
-7. Optional: `bash tools/install-skills.sh` makes the skills work from any folder on your computer.
+## Find your way around
+`START-HERE.md` lists where everything is. `AGENTS.md` has the rules your AI follows, with a spot at the bottom for your own. `MEMORY.md` is what it has learned. Every main folder has a `README.md` that says what goes in it.
 
-## How an employee uses it
-1. The owner gives them **read access** to the company's vault repo.
-2. They download it, open it in Obsidian, and run `python3 tools/sync.py` once.
-3. They read `START-HERE.md` and `company/onboarding/`, then work through the teams their job needs.
-4. They don't change the vault directly: a better way of doing something goes in as a proposed change (a pull request) that the owner approves.
-5. Their own notes, drafts and to-dos go in their own personal vault, not here.
+You can ignore the folders that start with a dot, `CLAUDE.md` and `GEMINI.md`. The sync command keeps them up to date.
 
-## Who gets what
-| Person | Company vault (this repo) | Marketing headquarters (automations, keys as GitHub secrets) |
-|---|---|---|
-| Owner | Full access | Full access |
-| Tech lead | Full access | Full access |
-| Employee | Read-only; changes go in as proposals | No access by default |
+## Sharing it with a teammate
+Give them **read access** to this repo. They clone it, open it in Obsidian and start with `company/onboarding/`. They send changes as a pull request for you to approve. They don't need the headquarters repo unless they run your automations.
 
-## Never in this repo
-Keys, passwords or tokens · private client details the work doesn't need · logs · code that runs on its own (your headquarters repo) · your website's files (your website repo).
+## Never put in here
+Keys or passwords, private client details the work doesn't need, code that runs on its own, or your website's files.

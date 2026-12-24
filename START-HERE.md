@@ -1,44 +1,35 @@
-# <Company> Company Vault — start here
+# Where everything is
 
-**For people and agents. Read this first.**
+New here? Read `README.md` first. This page is the map.
 
-This vault is the company's main knowledge base. Some things live elsewhere on purpose; for those, the section points to the exact page and never copies it. It is never a log: if something gets a new row every time it happens, it lives in its own tool and this vault points at it (`architecture/Vault Architecture.md`).
-
-## You have two repos
-| Repo | What it's for | Made from |
-|---|---|---|
-| **This one: your company vault** (`<company>-company-vault`) | What you know, how you sound, your agent teams and their skills, and a description of everything that runs on its own. Open it in Obsidian. | github.com/ThatVibeCoder/tvs-company-vault-template |
-| **Your second repo: your marketing headquarters** (`<company>-marketing-headquarters`) | The things that run: automations, GitHub Actions, the posting queue, the dashboard picture. | github.com/ThatVibeCoder/tvs-marketing-headquarters |
-
-Later in the course your website gets a third repo of its own (`<company>-website`).
-
-## Where everything is
 | You're looking for | Go to |
 |---|---|
-| What the company is, the money, the week | `business.md` |
-| How this vault is built: kinds of page, the log test, what never goes here | `architecture/Vault Architecture.md` |
-| Strategy, decisions, KPIs | `company/strategy/` |
+| What the business is, the money, the week, the tools | `business.md` |
+| Who you serve, voice, colors, fonts | `brand/` |
+| What you sell and its price | `brand/offer.md` |
+| What gets delivered for each offer | `knowledge/offers/` |
 | Goals | `knowledge/goals.md` |
-| Competitors | `knowledge/competitors/` |
-| What you sell and its price | `brand/offer.md` (more offers: `brand/offers/`; what gets delivered: `knowledge/offers/`) |
-| The sales process | `sales/process/` |
-| Scripts | `sales/scripts/` |
-| Sales psychology | `sales/psychology/` |
-| How-to pages and SOPs | `operations/playbook/` |
-| Policies and procedures | `operations/policies/` |
-| Voice, colors, fonts, who you serve (ICP) | `brand/` (more buyers: `brand/icps/`) |
-| Social media: every platform, frameworks, hooks | `marketing/social/` |
-| Websites: what each one is for and where its code lives | `marketing/websites/` |
-| Compliance, contracts | `operations/compliance/` |
-| A new teammate's first day | `company/onboarding/` |
+| Competitors, topics, examples worth copying, reports | `knowledge/` |
+| Direction, decisions, KPIs | `company/strategy/` |
 | Team, hiring, meetings | `company/team/` |
 | Finances | `company/finances/` |
-| Departments, agent teams, team members, skills | `departments/` |
-| The rules every AI follows | `AGENTS.md` |
-| What runs on its own: one description page each | `routines/` (the code is in your headquarters repo) |
-| Clients you do work for: setup facts and the one allowed log | `clients/` |
-| What's been learned: topics, swipes, outliers, reports | `knowledge/` |
-| Full table of homes and formats | `docs/REFERENCE.md` |
-| The sync command and the skill installer | `tools/` |
+| A new teammate's first day | `company/onboarding/` |
+| How-to pages | `operations/playbook/` |
+| Policies | `operations/policies/` |
+| Compliance, contracts | `operations/compliance/` |
+| The sales process | `sales/process/` |
+| Scripts | `sales/scripts/` |
+| Why buyers say yes or no | `sales/psychology/` |
+| Where prices live, if that's another tool | `sales/offers/` |
+| Social media: each platform and its hooks | `marketing/social/` |
+| Your websites and where their code lives | `marketing/websites/` |
+| Clients you do work for | `clients/` |
+| Departments, agent teams, skills | `departments/` |
+| What runs on its own | `routines/` |
+| Unfinished work to pick back up | `handoffs/` |
+| Rules for every AI, and what it has learned | `AGENTS.md`, `MEMORY.md` |
+| How this vault is built | `architecture/` |
+| The exact home and format of a file | `docs/REFERENCE.md` |
+| The sync command | `tools/` |
 
 A page that says `_Not filled in yet._` is missing: ask, don't invent.

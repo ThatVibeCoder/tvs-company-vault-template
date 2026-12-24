@@ -2,9 +2,9 @@
 
 What your business has learned, filed so any team member can find it. `business.md` and `brand/` say who you are; this folder holds what you've found out.
 
-**What goes here:** knowledge (what you know and why) and pointers (where live information sits and how to read it). Every page here passes the log test: it does not grow a new row or a new file every time something happens (see `architecture/Vault Architecture.md`).
+**What goes here:** knowledge (what you know and why) and pointers (where live information sits and how to read it).
 
-**What never goes here:** logs (every post, every lead, every run), copies of things that live in another tool (point at them instead), anything about one client (`clients/<client>/`), keys or passwords. Never loose files at the top of `knowledge/`: file a finding in the folder below that fits, and ask before making a new one.
+**What never goes here:** logs (see the log test in `architecture/Vault Architecture.md`), copies of things that live in another tool (point at them instead), anything about one client (`clients/<client>/`), keys or passwords. Never loose files at the top of `knowledge/`: file a finding in the folder below that fits, and ask before making a new one.
 
 | What | Where | Kind | Filled by |
 |---|---|---|---|
@@ -22,9 +22,7 @@ What your business has learned, filed so any team member can find it. `business.
 
 Team members read their team's packs and the files above before big builds, the same way they read `brand/` before writing.
 
-## Where the old pages went
-- **`hooks.md`** was folded into `marketing/social/hooks/<platform>.md`, so hooks have one home.
-- **`topics.md`** no longer has a Used list: a used topic is marked `(used)` where it sits.
+Hooks live in `marketing/social/hooks/<platform>.md`. If an older skill says `knowledge/hooks.md`, it means those files.
 
 ## landing-pages.json
 

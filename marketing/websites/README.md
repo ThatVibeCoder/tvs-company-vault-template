@@ -6,6 +6,6 @@ Every site and landing page: what it's for, where its code lives.
 
 **What never goes here:** the website's files (they live in the website repo; every save there can put the site live), visitor numbers (read them in Google Analytics and Search Console when you need them).
 
-> **Router rule:** if this company keeps this information somewhere else (Notion, a CRM, a Google Doc), write a pointer to the exact page here instead of copying it, so nothing exists twice. If it lives here, write it here.
+> **Router rule:** if you keep this somewhere else (Notion, a CRM, a Google Doc), put a link to the exact page here instead of a copy.
 
 _Not filled in yet._

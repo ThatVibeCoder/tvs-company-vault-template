@@ -1,5 +1,20 @@
 # Changelog
 
+## v7 · 2026-12-24
+- `AGENTS.md` is about a third of its old length. The details moved: where each file goes, sync errors, adding a team and where corrections go are in `docs/REFERENCE.md`. It has a new part on building for the future, and a spot at the bottom for your own rules.
+- New `MEMORY.md`: what your AI has learned, read at the start of every chat. `CLAUDE.md` and `GEMINI.md` now load it with `AGENTS.md`.
+- New `handoffs/`: short notes that let a new chat pick up unfinished work.
+- `README.md` is the front door and has the setup steps. `START-HERE.md` is only the map of where everything is.
+- `architecture/Vault Architecture.md`, `docs/REFERENCE.md` and the folder READMEs are shorter. No folder or file moved, so your lessons and skills work as before.
+
+### How to update
+1. Add `MEMORY.md` (only if you don't have one) and `handoffs/README.md`.
+2. Take the new `AGENTS.md`. If you added anything to yours, move it into "Your own rules" at the bottom.
+3. Take the new `tools/sync.py`, `README.md`, `START-HERE.md`, `docs/REFERENCE.md` and `architecture/Vault Architecture.md`. If you added rows to a table, carry them over.
+4. Take the new `save-work` and `add-from-template` skills (GitHub Agent).
+5. The shorter folder READMEs are optional. Keep any you've filled in.
+6. Change `VERSION` to 7, run the sync command, then save-work.
+
 ## v6 · 2026-12-01
 - The Website Team now ships in the template, next to the Dev Team: `departments/marketing/website-team/`. Page Builder (write-headlines, page-copy, style-the-page, build-a-page, review-a-page) and Traffic Agent (seo-foundations, ai-visibility, speed-check, weekly-traffic-read), with two workflows, "build my landing page" and "audit my site".
 - The Page Builder uses whatever design skills or design repos are on the owner's computer (a DESIGN.md, a builder, a polish or critique skill), suggests updating them, and works fine with none. Brand colors and fonts always come from `brand/`.
